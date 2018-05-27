@@ -1,6 +1,12 @@
 Welcome to the gpunoise wiki!
 
-As documented on various reddit threads/comments:
+For those of you who don't know, there are an increasing number of people that "mine" various crypto currencies using GPUs from the likes of Nvidia, AMD, etc. If you have heard of this you probably hate me because you haven't been able to purchase a gaming GPU for a while. I don't know what to say about that.
+
+Anyway, I happen to have a GPU mining farm as documented here:
+
+https://www.reddit.com/r/gpumining/comments/7844d6/20_kw_mining_farm_now_with_pictures/
+
+I noticed fairly early on that cellular devices were unavailable in close proximity to this configuration, as mentioned on various reddit threads/comments:
 
 https://www.reddit.com/r/gpumining/comments/8mb7so/faraday_shielding_for_rigs/
 
