@@ -6,6 +6,8 @@ Anyway, I happen to have a GPU mining farm as documented here:
 
 https://www.reddit.com/r/gpumining/comments/7844d6/20_kw_mining_farm_now_with_pictures/
 
+You know, because "I mine HARD". Get it?
+
 I noticed fairly early on that cellular devices were unavailable in close proximity to this install, as mentioned on various reddit threads/comments:
 
 https://www.reddit.com/r/gpumining/comments/8mb7so/faraday_shielding_for_rigs/
