@@ -22,7 +22,7 @@ Survey equipment:
 
 Let's look at results.
 
-The first set of results comes from an EVGA GTX 1060 installed in a SuperMicro server case. First run is with overclock and fan settings enabled. Second run is with bminer mining equihash resulting in 100% GPU utilization as reported by nvidia-smi.
+The first set of results comes from a different, undisclosed location with a single EVGA GTX 1060 installed in a SuperMicro server case. First run is with overclock and fan settings enabled. Second run is with [bminer](https://www.bminer.me/) mining equihash resulting in 100% GPU utilization as reported by nvidia-smi.
 
 LTE "range 1":
 
