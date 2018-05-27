@@ -24,6 +24,12 @@ Let's look at results.
 
 The first set of results comes from a different, undisclosed location with a single EVGA GTX 1060 installed in a SuperMicro server case. First run is with overclock and fan settings enabled. Second run is with [bminer](https://www.bminer.me/) mining equihash resulting in 100% GPU utilization as reported by nvidia-smi.
 
+"Ranges" are the lazy ranges from the script in this project (as of this writing):
+
+Range 1: 617 - 746 MHz
+Range 2: 1710 - 1790 MHz
+Range 3: 2110 - 2190 MHz
+
 LTE "range 1":
 
 ![LTE range 1](https://github.com/iminehard/gpunoise/blob/master/results/1060case/uslte1-oc-1060case.png)
