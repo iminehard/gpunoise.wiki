@@ -14,6 +14,12 @@ https://www.reddit.com/r/gpumining/comments/8mb7so/faraday_shielding_for_rigs/dz
 
 ...etc. I was curious why I didn't seem to get cell service when standing next to more than 100 Nvidia GPUs. Luckily we live in an amazing age where $20 and some internet knowledge brings you the RTL-SDR and you can figure these things out. That's what this project is about.
 
+Survey equipment:
+
+- Laptop (wifi disabled), running Ubuntu 18.04
+- E4000-based RTL-SDR tuner (we need to get to 2.2 GHz, yo)
+- El-cheapo omnidirectional telescoping antenna in a fixed configuration/location (unless otherwise noted). We're trying to measure noise so I wasn't too crazy about this.
+
 Let's look at results.
 
 The first set of results comes from an EVGA GTX 1060 installed in a SuperMicro server case. First run is with overclock and fan settings enabled. Second run is with bminer mining equihash resulting in 100% GPU utilization as reported by nvidia-smi.
