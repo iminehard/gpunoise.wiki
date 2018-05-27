@@ -1,6 +1,6 @@
 Welcome to the gpunoise wiki!
 
-For those of you who don't know, there are an increasing number of people that "mine" various crypto currencies using GPUs from the likes of Nvidia, AMD, etc. If you have heard of this you're probably triggered because you haven't been able to purchase a gaming GPU for a while. I don't know what to say about that...
+For those of you who don't know, there are an increasing number of people that "mine" various crypto currencies using GPUs from the likes of Nvidia, AMD, etc. If you have heard of this you're probably upset because you haven't been able to purchase a gaming GPU for a while. I don't know what to say about that...
 
 Anyway, I happen to have a GPU mining farm as documented here:
 
