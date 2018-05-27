@@ -6,19 +6,19 @@ Anyway, I happen to have a GPU mining farm as documented here:
 
 https://www.reddit.com/r/gpumining/comments/7844d6/20_kw_mining_farm_now_with_pictures/
 
-I noticed fairly early on that cellular devices were unavailable in close proximity to this configuration, as mentioned on various reddit threads/comments:
+I noticed fairly early on that cellular devices were unavailable in close proximity to this install, as mentioned on various reddit threads/comments:
 
 https://www.reddit.com/r/gpumining/comments/8mb7so/faraday_shielding_for_rigs/
 
 https://www.reddit.com/r/gpumining/comments/8mb7so/faraday_shielding_for_rigs/dzmfqyl/
 
-...etc. I was curious why I didn't seem to get cell service when standing next to more than 100 Nvidia GPUs in an open air configuration, with no chassis, grounding etc. If you think my setup is bad you should see what some other "miners" are up to... Anyway, luckily we live in an amazing age where $20 and some internet knowledge brings you the RTL-SDR and you can figure these things out. That's what this project is about.
+...etc. I was curious why I didn't seem to get cell service when standing next to more than 100 Nvidia GPUs in an open air configuration, with no chassis, "grounding" etc. If you think my setup is bad you should see what some other "miners" are up to... Anyway, luckily we live in an amazing age where $20 and some internet knowledge brings you the RTL-SDR and you can figure these things out. That's what this project is about.
 
 Survey equipment:
 
-- Laptop (wifi disabled), running Ubuntu 18.04
+- Laptop (wifi and bt disabled), running Ubuntu 18.04
 - E4000-based RTL-SDR tuner (we need to get to 2.2 GHz, yo)
-- El-cheapo omnidirectional telescoping antenna in a fixed configuration/location (unless otherwise noted). We're trying to measure noise so I wasn't too crazy about this. I'm trying to count coins and gains, not SWR!
+- El-cheapo omnidirectional telescoping antenna in a fixed configuration/location (unless otherwise noted). We're trying to measure noise so I wasn't too concerned about this. I'm trying to count coins and gains, not SWR!
 
 Let's look at results.
 
