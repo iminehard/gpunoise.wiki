@@ -20,7 +20,7 @@ Survey equipment:
 - E4000-based RTL-SDR tuner (we need to get to 2.2 GHz, yo)
 - El-cheapo omnidirectional telescoping antenna in a fixed configuration/location (unless otherwise noted). We're trying to measure noise so I wasn't too concerned about this. I'm trying to count coins and gains, not SWR! That said I did do the insane LTE base station PPM calibrations for my hardware so these results and frequencies are at least somewhat valid...
 
-"Back off man, I'm a scientist"
+**"Back off man, I'm a scientist"**
 
 Let's look at results.
 
