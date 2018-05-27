@@ -20,6 +20,8 @@ Survey equipment:
 - E4000-based RTL-SDR tuner (we need to get to 2.2 GHz, yo)
 - El-cheapo omnidirectional telescoping antenna in a fixed configuration/location (unless otherwise noted). We're trying to measure noise so I wasn't too concerned about this. I'm trying to count coins and gains, not SWR! That said I did do the insane LTE base station PPM calibrations for my hardware so these results and frequencies are at least somewhat valid...
 
+"Back off man, I'm a scientist"
+
 Let's look at results.
 
 The first set of results comes from a different, undisclosed location with a single EVGA GTX 1060 installed in a SuperMicro server case. First run is with overclock and fan settings enabled. Second run is with [bminer](https://www.bminer.me/) mining equihash resulting in 100% GPU utilization as reported by nvidia-smi.
