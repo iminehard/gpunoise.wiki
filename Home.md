@@ -18,7 +18,7 @@ Survey equipment:
 
 - Laptop (wifi disabled), running Ubuntu 18.04
 - E4000-based RTL-SDR tuner (we need to get to 2.2 GHz, yo)
-- El-cheapo omnidirectional telescoping antenna in a fixed configuration/location (unless otherwise noted). We're trying to measure noise so I wasn't too crazy about this.
+- El-cheapo omnidirectional telescoping antenna in a fixed configuration/location (unless otherwise noted). We're trying to measure noise so I wasn't too crazy about this. I'm trying to count coins and gains, not SWR!
 
 Let's look at results.
 
