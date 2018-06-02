@@ -21,6 +21,8 @@ https://www.reddit.com/r/gpumining/comments/8mb7so/faraday_shielding_for_rigs/dz
 
 ...etc. I was curious why I didn't seem to get cell service when standing next to more than 100 Nvidia GPUs in an open air configuration, with no chassis, "grounding" etc. If you think my setup is bad you should see what some other "miners" are up to... Anyway, luckily we live in an amazing age where $20 and some internet knowledge brings you the RTL-SDR and you can figure these things out. That's what this project is about.
 
+Also inspired by [this article about ASIC mining.](https://arstechnica.com/information-technology/2018/02/bitcoin-miner-in-nyc-home-interfered-with-t-mobile-network-fcc-says/)
+
 ## Methodology
 
 - Laptop (wifi and bt disabled), running Ubuntu 18.04
