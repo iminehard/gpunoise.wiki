@@ -78,6 +78,12 @@ For completeness here are diffs for the other LTE ranges as described elsewhere 
 
 So, basically just the kind of amplitude changes that one would expect from moving outdoors to indoors.
 
+### (Mostly) Full VHF+UHF Scan
+
+This is possibly the most interesting, there is a substantial amount of spurious emissions between 100 and 400 MHz, with especially high amplitude between 100 and 300 MHz. These spurious emissions could definitely interfere with a variety of licensed transmitters in the United States and elsewhere.
+
+![VHF UHF](https://github.com/iminehard/gpunoise/blob/master/results/gpufarm/vhfuhf-diff.png)
+
 ## TO-DO
 * LTE spectrum in use in other countries
 * Investigate potential relationship between GPU clock rates and frequency of noise emitted
